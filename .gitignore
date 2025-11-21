@@ -1,0 +1,4 @@
+# Ignorar as senhas
+.env
+# Ignorar a pasta de módulos
+node_modules/
